@@ -1,0 +1,69 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# === Môi trường ảo (Virtual Environments) ===
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# === IDEs / Editors ===
+.ipynb_checkpoints
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# === Hệ điều hành ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# === Dữ liệu và Dataset (Tập tin nặng) ===
+dataset/
+dataset_rafdb/
+archive/
+*.zip
+*.tar.gz
+*.rar
+
+# === Mô hình huấn luyện (Model Checkpoints - Nặng >30MB) ===
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.onnx
+*.pb
+
+# === Lưu ý: Bạn có thể chọn có hoặc không commit các hình ảnh kết quả (.png) ===
+# Nếu muốn bỏ qua các hình ảnh ma trận nhầm lẫn / lịch sử huấn luyện sinh ra tự động:
+# cm_*.png
+# history_*.png
